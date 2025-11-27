@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Health Tracker App</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Health Tracker</h1>
+
+    <div class="tracker">
+      <h3>Food Calories: <span id="calories">0</span></h3>
+      <button id="calories" onclick="updateCalories()">+100 Calories</button>
+    </div>
+
+    <div class="tracker">
+      <h3>Water Cups: <span id="water">0</span></h3>
+      <button onclick="updateWater()">+1 Cup</button>
+    </div>
+
+    <div class="tracker-b">
+      <h3>Exercise Minutes: <span id="exercise">0</span></h3>
+      <button onclick="updateExercise()">+10 Min</button>
+      <button onclick="updateExercise2()">-10 Min</button>
+    </div>
+
+    <div class="total">
+      <h2>Total Score: <span id="SubTotal">0</span></h2>
+    </div>
+   <div class="last">
+     <button class="reset-btn" onclick="resetAll()">Reset All</button>
+   </div>
+  </div>
+  <script src="js/first.js"></script>
+</body>
+</html>
